@@ -1,0 +1,39 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background: #eef1f8; color: #1c2340; }
+
+header { text-align: center; color: white; padding: 36px 16px 80px;
+  background: linear-gradient(135deg, #1e2a6e, #4b3fbf); }
+header h1 { margin: 0; font-size: clamp(1.5rem, 5vw, 2.4rem); }
+header p { margin: 8px 0 0; opacity: 0.85; }
+
+.card { max-width: 960px; margin: -48px auto 32px; padding: 24px; background: white;
+  border-radius: 16px; box-shadow: 0 10px 30px rgba(30, 42, 110, 0.15); }
+.login { max-width: 420px; text-align: center; }
+.login nav { display: flex; }
+.login nav button { flex: 1; }
+.login form { flex-direction: column; align-items: stretch; }
+.login form input { flex: none; }
+
+.topbar { display: flex; justify-content: space-between; align-items: center; font-size: 1.15rem; }
+h2 { font-size: 1.15rem; margin: 28px 0 12px; padding: 10px 14px;
+  background: #f0effc; border-left: 5px solid #4b3fbf; border-radius: 6px; }
+.login h2 { background: none; border: 0; }
+
+input, select, button { font: inherit; min-height: 44px; margin: 4px; padding: 8px 14px;
+  border: 1px solid #c3c8e0; border-radius: 8px; }
+input:focus-visible, select:focus-visible, button:focus-visible { outline: 3px solid #8f86e8; }
+button { background: white; color: #2d2a8a; font-weight: 600; cursor: pointer; }
+button:hover { background: #e8e6fb; }
+button:disabled { opacity: 0.5; cursor: default; }
+button[aria-pressed="true"], button.primary, form button { background: #4b3fbf; border-color: #4b3fbf; color: white; }
+
+form { display: flex; flex-wrap: wrap; align-items: center; }
+form input { flex: 1 1 200px; min-width: 0; }
+.row { display: flex; flex-wrap: wrap; align-items: center; padding: 8px; border-bottom: 1px solid #e3e6f3; }
+.row span { flex: 1 1 140px; overflow-wrap: anywhere; }
+.toast { position: sticky; top: 0; text-align: center; background: white; color: #2d2a8a; }
+
+@media (max-width: 600px) {
+  .card { margin: -48px 10px 20px; padding: 14px; }
+  form input, form button, .row span { flex-basis: 100%; }
+}
